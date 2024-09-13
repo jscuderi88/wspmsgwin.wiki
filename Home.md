@@ -8,7 +8,7 @@ python -m venv .venv
 
 #Activar entorno<br>
 
-- ffff  .\.venv\Scripts\Activate.ps1
+- ffff  .\\.venv\Scripts\Activate.ps1
 
 #Instalar dependencias<br>
 
