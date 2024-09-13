@@ -2,14 +2,14 @@ Welcome to the wspmsgwin wiki!
 
 # Creación de entorno .venv:
 
-#Crear entorno
+#Crear entorno/n
 
 python -m venv .venv
 
-#Activar entorno
+#Activar entorno/n
 
 .\.venv\Scripts\Activate.ps1
 
-#Instalar dependencias
+#Instalar dependencias/n
 
 pip install -r requirements.txt
