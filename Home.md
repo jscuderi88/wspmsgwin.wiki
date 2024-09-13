@@ -1,5 +1,7 @@
 Welcome to the wspmsgwin wiki!
 
+Luego de clonar un repositorio o hacer un pull:
+
 # Creación de entorno .venv:
 
 #Crear entorno<br>
