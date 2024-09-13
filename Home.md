@@ -13,3 +13,6 @@ Welcome to the wspmsgwin wiki!
 #Instalar dependencias<br>
 
 - pip install -r requirements.txt
+
+
+# # Compilación con pyinstaller
